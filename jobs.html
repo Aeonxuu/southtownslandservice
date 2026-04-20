@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs - Southtowns Land Services</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+        <div class="container-fluid navbar-container">
+            <a class="navbar-brand" href="index.html">
+                <img src="media/icons/business_icon.png" alt="Logo" class="navbar-logo">
+                <span class="brand-text">SOUTHTOWNS LAND SERVICES</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#home">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#services">SERVICES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="jobs.html">JOBS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">CONTACT</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Jobs Gallery Section -->
+    <section class="jobs-section">
+        <div class="container">
+            <h1 class="section-title">OUR PROJECTS</h1>
+
+            <div class="featured-jobs-block">
+                <div class="featured-section-header">
+                    <h2 class="featured-heading">Big time projects that define the work</h2>
+                </div>
+
+                <div class="featured-gallery-grid" id="featuredGalleryGrid">
+                    <!-- Featured gallery cards will be generated here by JavaScript -->
+                </div>
+            </div>
+
+            <div class="all-jobs-block">
+                <div class="jobs-subsection-header">
+                    <h2 class="jobs-subsection-title">All Jobs</h2>
+                </div>
+            
+            <!-- Gallery Grid -->
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery cards will be generated here by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div class="modal fade" id="jobModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Job Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Carousel for images -->
+                    <div id="jobCarousel" class="carousel slide">
+                        <div class="carousel-inner" id="carouselImages">
+                            <!-- Images will be loaded here -->
+                        </div>
+                        
+                        <!-- Previous button -->
+                        <button class="carousel-control-prev" id="jobPrevBtn" type="button" aria-label="Previous image">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        
+                        <!-- Next button -->
+                        <button class="carousel-control-next" id="jobNextBtn" type="button" aria-label="Next image">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Mobile dots indicator -->
+                    <div class="carousel-dots-mobile" id="carouselDots"></div>
+                    
+                    <!-- Job description -->
+                    <p class="job-description mt-3" id="modalDescription"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">&copy; Southtowns Land Service LLC by Lalaine DC</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+    <script src="gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+         "id":  42,
+         "title":  "Foundation Excavation & Site Development",
+         "description":  "We executed a large-scale foundation excavation, utilizing precision leveling to ensure a perfectly flat and stable base for new construction. Our team managed deep-trenching and sub-grade preparation, providing a structurally sound 'blank canvas' for the upcoming build.",
+         "imageCount":  20
+     },
+     {
+         "id":  43,
+         "title":  "Waterfall Stream Reclamation & Erosion Control",
+         "description":  "We executed a complete restoration of this property’s waterway, transforming an overgrown drainage area into a clean, functional stream. Our team cleared significant brush and debris, followed by heavy excavation to reshape the slope. We finalized the job with strategic boulder landscaping to create structural stability for the bridge crossing and armor the waterfall against future erosion.",
+         "imageCount":  5
+     },
+     {
+         "id":  42,
+         "title":  "Foundation Excavation & Site Development",
+         "description":  "We executed a large-scale foundation excavation, utilizing precision leveling to ensure a perfectly flat and stable base for new construction. Our team managed deep-trenching and sub-grade preparation, providing a structurally sound 'blank canvas' for the upcoming build.",
+         "imageCount":  20
+     },
+     {
+         "id":  42,
+         "title":  "Foundation Excavation & Site Development",
+         "description":  "We executed a large-scale foundation excavation, utilizing precision leveling to ensure a perfectly flat and stable base for new construction. Our team managed deep-trenching and sub-grade preparation, providing a structurally sound 'blank canvas' for the upcoming build.",
+         "imageCount":  20
+     },
+     {
+         "id":  42,
+         "title":  "Foundation Excavation & Site Development",
+         "description":  "We executed a large-scale foundation excavation, utilizing precision leveling to ensure a perfectly flat and stable base for new construction. Our team managed deep-trenching and sub-grade preparation, providing a structurally sound 'blank canvas' for the upcoming build.",
+         "imageCount":  20
+     }
+    
+  ]
+}
